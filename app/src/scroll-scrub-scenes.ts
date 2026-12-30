@@ -1,0 +1,73 @@
+import type { ScrollScrubScene, ScrollScrubTheme } from "@/components/scroll-scrub/scroll-scrub";
+
+export const scrollScrubTheme: ScrollScrubTheme = {
+  accent: "#B5C47A",
+  background: "#10231F",
+  ink: "#F1F4EF",
+  muted: "#D4DDD6",
+};
+
+// Four independent, clean stills restore the original scroll-led visual journey.
+// No damaged video frames are loaded; each image crossfades as the visitor scrolls.
+export const scrollScrubScenes: ScrollScrubScene[] = [
+  {
+    id: "materia-do-cuidado",
+    label: "",
+    poster: "/assets/aurea/hires/skincare-4x.webp",
+    mobilePoster: "/assets/aurea/hires/skincare-4x.webp",
+    clip: "",
+    mobileClip: "",
+    title: "Cuidado que respeita sua essência.",
+    body: "Uma experiência estética guiada por escuta, critério e naturalidade.",
+    kicker: "Estética contemporânea",
+    tags: ["Cuidado individual", "Beleza natural"],
+    scroll: 1.8,
+    objectPosition: "center center",
+    mobileObjectPosition: "center center",
+  },
+  {
+    id: "escuta-e-individualidade",
+    label: "",
+    poster: "/assets/aurea/hires/consultation-4x.webp",
+    mobilePoster: "/assets/aurea/hires/consultation-4x.webp",
+    clip: "",
+    mobileClip: "",
+    title: "Cada cuidado começa com escuta.",
+    body: "Um olhar atento para suas necessidades, suas escolhas e o que faz sentido para você.",
+    kicker: "Cuidado individual",
+    tags: [],
+    scroll: 1.8,
+    objectPosition: "center center",
+    mobileObjectPosition: "center center",
+  },
+  {
+    id: "o-espaco-do-cuidado",
+    label: "",
+    poster: "/assets/aurea/hires/reception-4x.webp",
+    mobilePoster: "/assets/aurea/hires/reception-4x.webp",
+    clip: "",
+    mobileClip: "",
+    title: "Um espaço pensado para acolher.",
+    body: "Uma atmosfera serena, contemporânea e reservada para viver cada etapa com tranquilidade.",
+    kicker: "O espaço AURÉA",
+    tags: [],
+    scroll: 1.8,
+    objectPosition: "center center",
+    mobileObjectPosition: "center center",
+  },
+  {
+    id: "beleza-com-naturalidade",
+    label: "",
+    poster: "/assets/aurea/hires/treatment-room-4x.webp",
+    mobilePoster: "/assets/aurea/hires/treatment-room-4x.webp",
+    clip: "",
+    mobileClip: "",
+    title: "Naturalidade em cada detalhe.",
+    body: "Beleza sem fórmulas prontas, com escolhas conscientes e respeito à individualidade.",
+    kicker: "A essência do cuidado",
+    tags: [],
+    scroll: 1.8,
+    objectPosition: "center center",
+    mobileObjectPosition: "center center",
+  },
+];
